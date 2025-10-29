@@ -1,0 +1,14 @@
+[project]
+name = "email-helper-mcpv0-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.13.0.2",
+    "google-api-python-client>=2.185.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.2",
+    "python-dateutil>=2.9.0.post0",
+    "tzdata>=2025.2",
+]
